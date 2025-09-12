@@ -36,3 +36,5 @@ Lin, S., Xu, Y., Zhao, S., Wang, Y., & Xu, J. (2023). TransETA: transformer netw
 * Results & performance | – Outperformed all baselines: – Chengdu: MAE ↓6.19s, MAPE ↓2.34% vs. DeepTTE – Porto: MAE ↓8.73s, MAPE ↓3.64% vs. DeepGTT – Ablation: each component (GCN, transformer, deep forest) contributed to performance gains; GCN most critical – More stable across long trips and congestion periods; better generalization across datasets
 * Future scope | integrate multi-source and multimodal data (images, videos, resident behavior); develop automated hyperparameter search and neural architecture search to reduce manual tuning; adapt models to new cities with diverse road networks
 * Notes/keywords |keywords: ETA prediction, transformer, graph convolutional network, deep forest, traffic congestion limitations: high dependence on large datasets; computationally intensive; domain adaptation required for new cities
+
+<img width="855" height="449" alt="image" src="https://github.com/user-attachments/assets/16fe008e-0cb4-4352-9b97-701ea7e71b12" />
