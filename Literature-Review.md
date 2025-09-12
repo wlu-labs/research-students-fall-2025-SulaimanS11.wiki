@@ -25,5 +25,5 @@ Microsoft AI (2025). The path to medical superintelligence. Microsoft AI News. h
 * Future scope | extend AI systems into real clinical workflows; ensure trust and safety; integrate with Microsoft’s broader health ecosystem (e.g., RAD-DINO for radiology, Dragon Copilot for clinicians); refine benchmarks for reasoning, not memorization; move toward “medical superintelligence”
 * Notes/keywords | keywords: generative AI, medical superintelligence, diagnosis, benchmark, NEJM, clinical reasoning limitations: evaluation limited to retrospective NEJM cases; not yet validated in real-time patient care; issues of trust, safety, and regulatory acceptance remain
 
-<img width="1024" height="800" alt="image" src="https://github.com/user-attachments/assets/5d12d6cb-0b61-4b47-9c39-a7b34bd5adcf" />
+<img width="1024" height="720" alt="image" src="https://github.com/user-attachments/assets/5d12d6cb-0b61-4b47-9c39-a7b34bd5adcf" />
 
