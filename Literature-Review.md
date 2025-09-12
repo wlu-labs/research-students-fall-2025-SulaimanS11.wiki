@@ -27,3 +27,12 @@ Microsoft AI (2025). The path to medical superintelligence. Microsoft AI News. h
 
 <img width="1024" height="720" alt="image" src="https://github.com/user-attachments/assets/5d12d6cb-0b61-4b47-9c39-a7b34bd5adcf" />
 
+# paper 3
+
+* Title and citation:
+Lin, S., Xu, Y., Zhao, S., Wang, Y., & Xu, J. (2023). TransETA: transformer networks for estimated time of arrival with local congestion representation. Applied Intelligence, 53, 30384–30399. https://doi.org/10.1007/s10489-023-05139-6
+* Objectives | improve vehicle ETA prediction accuracy by addressing limitations of LSTM-based models and underuse of local traffic information; design a hybrid deep learning model integrating congestion-aware GCN, transformer, and deep forest
+* Data/Methods | – Datasets: Chengdu taxi dataset (9.7M trajectories), Porto taxi dataset (442 taxis, 1 year) – Modules: Graph Convolutional Network (local congestion features), Transformer (dynamic trajectory data), Deep Forest (static features) – Techniques: map-matching, equidistant resampling, Time2Vec for time encoding, ablation studies – Evaluation: compared with TEMP, XGBoost, LSTM, DeepTTE, DeepGTT using MAE & MAPE
+* Results & performance | – Outperformed all baselines: – Chengdu: MAE ↓6.19s, MAPE ↓2.34% vs. DeepTTE – Porto: MAE ↓8.73s, MAPE ↓3.64% vs. DeepGTT – Ablation: each component (GCN, transformer, deep forest) contributed to performance gains; GCN most critical – More stable across long trips and congestion periods; better generalization across datasets
+* Future scope | integrate multi-source and multimodal data (images, videos, resident behavior); develop automated hyperparameter search and neural architecture search to reduce manual tuning; adapt models to new cities with diverse road networks
+* Notes/keywords |keywords: ETA prediction, transformer, graph convolutional network, deep forest, traffic congestion limitations: high dependence on large datasets; computationally intensive; domain adaptation required for new cities
