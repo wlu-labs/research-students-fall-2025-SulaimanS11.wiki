@@ -4,3 +4,5 @@ With batch/matrix orsm api: 180 steps in 21 seconds (95.84% improvement)
   
 
     simulation completes in 00:2:21 (2 mins 21 seconds) from the original estimate of 129 hours (99.97% improvement)
+
+<img width="800" height="600" alt="Screenshot 2025-11-01 at 8 50 42 PM" src="https://github.com/user-attachments/assets/cdf7e5fd-6f98-4f41-b6fc-0c7ed416faef" />
