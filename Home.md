@@ -1,7 +1,7 @@
 Welcome to the research-students-fall-2025-SulaimanS11 wiki!
 
 
-[DTUMOS Analysis Graphs](https://github.com/wlu-labs/research-students-fall-2025-SulaimanS11/wiki/Codebase-Analysis-Charts-and-Graphs)
+[DTUMOS Analysis Graphs](https://github.com/wlu-labs/research-students-fall-2025-SulaimanS11/wiki/Codebase-Analysis-Graphs)
 
 
 [My DTUMOS Optimizations](https://github.com/wlu-labs/research-students-fall-2025-SulaimanS11/wiki/DTUMOS-Runtime-Optimization)
