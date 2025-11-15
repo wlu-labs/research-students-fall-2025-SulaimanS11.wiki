@@ -10,4 +10,14 @@
 
 
 ### Before
-<img width="1354" height="737" alt="image" src="https://github.com/user-attachments/assets/9de5adec-3acf-406e-92e1-8c5248cbb22b" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/9de5adec-3acf-406e-92e1-8c5248cbb22b" />
+
+
+
+
+
+
+#### Bug fixed, now graph almost matches Mubaraks simulation graph output
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/bbd12b9c-e7d1-4f02-97af-37cc797e2555" />
+
