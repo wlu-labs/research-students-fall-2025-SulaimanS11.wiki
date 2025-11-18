@@ -21,3 +21,6 @@
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/bbd12b9c-e7d1-4f02-97af-37cc797e2555" />
 
+
+#### Mubarrats Graph
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/b56351a2-201c-44c0-8a0e-0ab1d9b27136" />
