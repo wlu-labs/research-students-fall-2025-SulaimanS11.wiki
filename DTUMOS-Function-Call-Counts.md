@@ -1,5 +1,5 @@
 
-# TOP 20 MOST CALLED FUNCTIONS
+# Top 20 Most Called Functions
 
  1. utils.py                       calculate_straight_distance()     1,172,744 calls
  2. osrm_routing.py                osrm_batch_routing()                  1,716 calls
